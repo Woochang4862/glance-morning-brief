@@ -1,0 +1,9 @@
+# 비밀값 — 절대 커밋 금지
+.env
+*.token
+gateway.token
+
+# OS / 도구
+.DS_Store
+.omc/
+*.log
